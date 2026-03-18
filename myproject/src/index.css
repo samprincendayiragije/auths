@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .form-animate {
+        animation: animate 1s ;
+    }
+    .scrollbar {
+        scrollbar-width: none;
+    }
+    .animate-text{
+        animation: animateText 1s;
+    }
+    .mobile{
+        animation: mobile 2s;
+    }
+}
+
+@keyframes animateText {
+    from {
+        opacity: 0;
+        transform: translateY(1rem);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes mobile {
+    from {
+        opacity: 0;
+        border-radius: 20%;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+@keyframes animate {
+    from {
+        opacity: 1;
+        border-radius: 20%;
+    }
+    to{
+        opacity: 1;
+    }
+}
