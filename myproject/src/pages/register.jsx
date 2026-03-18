@@ -36,7 +36,7 @@ export default function Register () {
         api.post('/register-admin', userdata)
         .then(response=>{
             if (response.data.message === 'registered'){
-            alert(response.data.message)
+            localStorage.setItem('registered message' , response.data.message)
             localStorage.setItem('token', response.data.token)
             location.assign('http://localhost:5173/dashboard')
             }
@@ -51,8 +51,8 @@ export default function Register () {
 
     return(
         <section className="h-screen text-center bg-slate-950 flex">
-          {register ? ( <form onSubmit={handlesubmit} className="border-y-3 border-blue-500 w-120 rounded-2xl h-150 m-auto form-animate text-white flex flex-col gap-5 py-5">
-                <div className="flex items-center justify-center flex-col my-5">
+          {register ? ( <form onSubmit={handlesubmit} className="border-y-3 sm:text-md text-sm border-blue-500 sm:w-120 w-85 rounded-2xl sm:h-150 m-auto form-animate text-white flex flex-col gap-5 py-5">
+                <div className="flex items-center justify-center flex-col sm:my-5 my-3">
                     <Shield className="w-8 h-8 text-blue-500"/>
             <h2 className="text-3xl font-medium italic">Register as admin</h2>
 
@@ -116,7 +116,7 @@ export default function Register () {
         (
        
         <span className="text-white m-auto text-xl ">
-            <span className="absolute text-4xl font-semibold italic top-10 animate-pulse left-10">register admin</span>
+            <span className="absolute sm:text-4xl font-semibold italic top-10 animate-pulse sm:left-10 left-27">register admin</span>
             admin already exists
         <span className="ml-2 text-blue-500 font-medium"><a href="http://localhost:5173">login</a></span>
         </span>

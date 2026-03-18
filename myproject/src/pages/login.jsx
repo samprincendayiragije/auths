@@ -46,7 +46,7 @@ export default function Login() {
 
       <form
         onSubmit={handlesubmit}
-        className="sm:w-110 w-80 flex flex-col  m-auto overflow-scroll scrollbar py-10 border-y-4 items-center mobile border-blue-500 text-white rounded-2xl">
+        className="sm:w-110 w-80 flex flex-col sm:text-md text-sm m-auto overflow-scroll scrollbar py-10 border-y-4 items-center mobile border-blue-500 text-white rounded-2xl">
 
         <h1 className={`text-center text-3xl ${text ? 'text-white' : 'text-transparent'} duration-800 font-bold flex flex-col items-center gap-2 italic`}><Shield className={`w-8 h-8 ${text && 'text-blue-600'}`} /> LOGIN</h1>
 
@@ -62,7 +62,7 @@ export default function Login() {
         }
 
         <div
-          className="mt-20 sm:pl-5 pl-2 pr-2 w-full h-15 bg-white/10 flex items-center">
+          className="sm:mt-20 mt-10 sm:pl-5 pl-2 pr-2 w-full h-15 bg-white/10 flex items-center">
           <User />
           <input
             type="text"
@@ -74,7 +74,7 @@ export default function Login() {
         </div>
 
         <div
-          className="mt-5 sm:pl-5 pl-2 pr-2 w-full h-15 bg-white/10 flex items-center">
+          className="sm:mt-5 mt-3 sm:pl-5 pl-2 pr-2 w-full h-15 bg-white/10 flex items-center">
           <Mail />
           <input
             type="text"
@@ -86,7 +86,7 @@ export default function Login() {
         </div>
 
         <div
-          className="mt-5 sm:pl-5 pl-2 pr-2 w-full h-15 bg-white/10 flex items-center">
+          className="sm:mt-5 mt-3 sm:pl-5 pl-2 pr-2 w-full h-15 bg-white/10 flex items-center">
           <KeyRound />
           <input
             type="text"
@@ -98,9 +98,9 @@ export default function Login() {
         </div>
 
 
-        <div className="flex mt-3 justify-between items-center px-1 w-full">
-        <span className="text-sm pl-2 text-white/80">
-          <span>don't have account? </span>
+        <div className="flex mt-3 justify-between items-center sm:px-1 w-full">
+        <span className="sm:text-sm text-xs pl-2 text-white/80">
+          <span>don't have account?</span>
           <span
             onClick={ ()=>{
               location.assign('http://localhost:5173/register')
@@ -108,11 +108,13 @@ export default function Login() {
             className=" sm:text-md text-blue-500 font-semibold cursor-pointer">Register here</span>
         </span>
 
-        <a href="#" className="text-blue-500">forgot password</a>
+        <a href="#" className="text-blue-500 text-xs">forgot password</a>
         </div>
 
 
         <button className="mt-15 hover:border w-50 h-10 m-auto rounded-4xl text-2xl duration-200 font-bold hover:bg-transparent bg-blue-600"> login</button>
       </form>
 
-    </sec
+    </section>
+  )
+}
